@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Governed repository (tashhhhhh/ai-language-explainer) (`tashhhhhh/ai-language-explainer`). Default branch: **`main`**.
+Governed repository initialized by control-center (`tashhhhhh/ai-language-explainer`). Default branch: **`main`**.
 
 ## Commands
 
